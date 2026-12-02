@@ -552,8 +552,58 @@ setBpm(S.bpm); renderBeats(); requestAnimationFrame(frame);
   <h2>How it works</h2>
   <p style="margin-bottom:14px">Pendulum Metronome is a practice metronome with a swinging walnut-and-brass pendulum. Set any tempo from 20 to 300 BPM, tap the beat, choose beats per bar and accents, add subdivisions, and pick from four click sounds. A speed trainer raises the tempo as you play, and silent bars test whether you can keep time on your own.</p>
   <ol><li>Press Start, or Space, to begin.</li><li>Drag the big number, use the slider, or tap T in rhythm to set the tempo.</li><li>Click a beat circle to make it accented, normal or muted.</li><li>Turn on the speed trainer or silent bars for practice drills.</li></ol>
-  <h2>Questions</h2>
-  <details><summary>Is the timing accurate?</summary><p>Yes. Clicks are scheduled with the Web Audio clock, so they stay steady even when the page is busy.</p></details><details><summary>Can I use it with headphones?</summary><p>Yes. Any audio output works.</p></details><details><summary>Does it work offline?</summary><p>Once the page has loaded, the metronome itself needs no internet.</p></details>
+  <!--more--><div class="ui-more"><style>.ui-more p{margin:0 0 12px}.ui-more ul{margin:0 0 24px;padding-left:22px;display:grid;gap:6px}.ui-more ol{margin:0 0 24px}.ui-more h2{margin-top:6px}</style><style>
+.vz{margin:6px 0 30px;display:grid;gap:12px}
+.vz-cards{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.vz-card{border:1px solid rgba(127,127,127,.35);border-radius:14px;padding:14px 12px;text-align:center;background:rgba(127,127,127,.06)}
+.vz-card b{display:block;font-size:14px;margin-top:8px}
+.vz-card small{display:block;opacity:.75;font-size:12.5px;line-height:1.4;margin-top:2px}
+.vz-cap{font-size:13px;opacity:.7;margin:-18px 0 28px!important}
+.vz-flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.vz-chip{border:1px solid rgba(127,127,127,.45);border-radius:99px;padding:8px 14px;font-weight:600;font-size:14px;position:relative}
+.vz-arrow{opacity:.5}
+.vz-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;opacity:.85}
+.vz-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+@media (prefers-reduced-motion:reduce){.vz *{animation:none!important}}
+</style><h2>Tempo markings and their BPM</h2><div class="vz vz-tempo" style="overflow:hidden;padding:0 2px"><div style="position:relative;height:30px;border-radius:10px;overflow:hidden"><div title="Largo 40–60 BPM" style="position:absolute;left:0.0%;width:12.5%;top:0;bottom:0;background:#3b6ea5;border-right:2px solid rgba(255,255,255,.6)"></div><div title="Adagio 66–76 BPM" style="position:absolute;left:16.2%;width:6.2%;top:0;bottom:0;background:#4f8f8b;border-right:2px solid rgba(255,255,255,.6)"></div><div title="Andante 76–108 BPM" style="position:absolute;left:22.5%;width:20.0%;top:0;bottom:0;background:#6aa84f;border-right:2px solid rgba(255,255,255,.6)"></div><div title="Moderato 108–120 BPM" style="position:absolute;left:42.5%;width:7.5%;top:0;bottom:0;background:#c9a227;border-right:2px solid rgba(255,255,255,.6)"></div><div title="Allegro 120–168 BPM" style="position:absolute;left:50.0%;width:30.0%;top:0;bottom:0;background:#e07b39;border-right:2px solid rgba(255,255,255,.6)"></div><div title="Presto 168–200 BPM" style="position:absolute;left:80.0%;width:20.0%;top:0;bottom:0;background:#c4453c;border-right:2px solid rgba(255,255,255,.6)"></div></div><div style="position:relative;height:14px;margin-top:-6px"><span style="position:absolute;left:0.0%;transform:translateX(-50%);font-size:11px;opacity:.6">40</span><span style="position:absolute;left:25.0%;transform:translateX(-50%);font-size:11px;opacity:.6">80</span><span style="position:absolute;left:50.0%;transform:translateX(-50%);font-size:11px;opacity:.6">120</span><span style="position:absolute;left:75.0%;transform:translateX(-50%);font-size:11px;opacity:.6">160</span></div><div style="position:relative;height:38px"><div style="position:absolute;left:6.2%;transform:translateX(-50%);text-align:center;font-size:12px;line-height:1.2;white-space:nowrap" class="lb"><b style="font-size:12.5px">Largo</b><br>40–60</div><div style="position:absolute;left:19.4%;transform:translateX(-50%);text-align:center;font-size:12px;line-height:1.2;white-space:nowrap" class="lb"><b style="font-size:12.5px">Adagio</b><br>66–76</div><div style="position:absolute;left:32.5%;transform:translateX(-50%);text-align:center;font-size:12px;line-height:1.2;white-space:nowrap" class="lb"><b style="font-size:12.5px">Andante</b><br>76–108</div><div style="position:absolute;left:46.2%;transform:translateX(-50%);text-align:center;font-size:12px;line-height:1.2;white-space:nowrap" class="lb"><b style="font-size:12.5px">Moderato</b><br>108–120</div><div style="position:absolute;left:65.0%;transform:translateX(-50%);text-align:center;font-size:12px;line-height:1.2;white-space:nowrap" class="lb"><b style="font-size:12.5px">Allegro</b><br>120–168</div><div style="position:absolute;left:90.0%;transform:translateX(-50%);text-align:center;font-size:12px;line-height:1.2;white-space:nowrap" class="lb"><b style="font-size:12.5px">Presto</b><br>168–200</div></div></div><p class="vz-cap">Common tempo ranges, from 40 to 200 BPM. The ranges overlap in practice.</p>
+<p>Sheet music often gives the tempo as an Italian word instead of a number. These ranges are a common guide; composers and performers interpret them freely.</p>
+<ul>
+<li><b>Largo</b> — very slow and broad, about 40–60 BPM</li>
+<li><b>Adagio</b> — slow and relaxed, about 66–76 BPM</li>
+<li><b>Andante</b> — walking pace, about 76–108 BPM</li>
+<li><b>Moderato</b> — moderate, about 108–120 BPM</li>
+<li><b>Allegro</b> — fast and bright, about 120–168 BPM</li>
+<li><b>Presto</b> — very fast, about 168–200 BPM</li>
+</ul>
+<p>For popular music, slow ballads often sit around 60–80 BPM, most pop and rock songs around 100–130 BPM, dance and house music around 120–128 BPM, and drum and bass around 170 BPM.</p>
+
+<h2>Beats, accents and subdivisions</h2><style>
+@keyframes vzBeat{0%,100%{transform:scale(1);opacity:.35}6%{transform:scale(1.35);opacity:1}30%{transform:scale(1);opacity:.35}}
+.vz-beats{display:flex;gap:14px;align-items:center}
+.vz-beats span{width:26px;height:26px;border-radius:50%;background:currentColor;opacity:.35;animation:vzBeat 2s infinite}
+.vz-beats span.acc{background:#ff5d3b;opacity:.5}
+.vz-beats.sub span{width:14px;height:14px;animation-duration:2s}
+.vz-row{display:grid;grid-template-columns:140px 1fr;gap:14px;align-items:center;font-size:14px}
+.vz-beats{flex-wrap:wrap}
+@media (max-width:600px){.vz-row{grid-template-columns:1fr;gap:6px}.vz-beats{gap:9px}.vz-tempo .lb{font-size:10px!important}}
+</style><div class="vz"><div class="vz-row"><b>4 beats, accent on 1</b><div class="vz-beats"><span class="acc" style="animation-delay:0.0s"></span><span class="" style="animation-delay:0.5s"></span><span class="" style="animation-delay:1.0s"></span><span class="" style="animation-delay:1.5s"></span></div></div><div class="vz-row"><b>Eighth notes</b><div class="vz-beats sub"><span class="acc" style="animation-delay:0.0s;width:22px;height:22px"></span><span class="" style="animation-delay:0.25s;"></span><span class="" style="animation-delay:0.5s;width:22px;height:22px"></span><span class="" style="animation-delay:0.75s;"></span><span class="" style="animation-delay:1.0s;width:22px;height:22px"></span><span class="" style="animation-delay:1.25s;"></span><span class="" style="animation-delay:1.5s;width:22px;height:22px"></span><span class="" style="animation-delay:1.75s;"></span></div></div><div class="vz-row"><b>Triplets</b><div class="vz-beats sub"><span class="acc" style="animation-delay:0.000s;width:22px;height:22px"></span><span class="" style="animation-delay:0.167s;"></span><span class="" style="animation-delay:0.333s;"></span><span class="" style="animation-delay:0.500s;width:22px;height:22px"></span><span class="" style="animation-delay:0.667s;"></span><span class="" style="animation-delay:0.833s;"></span><span class="" style="animation-delay:1.000s;width:22px;height:22px"></span><span class="" style="animation-delay:1.167s;"></span><span class="" style="animation-delay:1.333s;"></span><span class="" style="animation-delay:1.500s;width:22px;height:22px"></span><span class="" style="animation-delay:1.667s;"></span><span class="" style="animation-delay:1.833s;"></span></div></div></div><p class="vz-cap">One bar at 120 BPM. The orange dot is the accent; small dots are subdivisions.</p>
+<p>The beat circles show one bar. Set how many beats it has — 4 for most songs, 3 for waltzes, 6 for many ballads in 6/8 — and click a circle to make it accented, normal or muted. An accent on beat one helps you feel where each bar starts. Muting beats 1 and 3 and keeping 2 and 4 gives you a backbeat click, the way drummers often practice.</p>
+<p>Subdivisions add quieter clicks between the beats: two per beat for eighth notes, three for triplets, four for sixteenths. Use them at slow tempos, where the space between beats is long, and for fast passages where every note has to land evenly.</p>
+
+<h2>Practice drills</h2>
+<ul>
+<li><b>Speed trainer:</b> set a start tempo, a target tempo, how many BPM to add and how often. The metronome raises the tempo by itself while you play, so you build speed without stopping to change settings.</li>
+<li><b>Silent bars:</b> the metronome plays a few bars, then goes quiet for a few. When it comes back, check whether you are still together. This is one of the best ways to build an internal sense of time.</li>
+<li><b>Tap tempo:</b> tap along with a recording to find its tempo, then practice the piece slower and work up to it.</li>
+<li><b>Slow first:</b> begin where you can play the passage perfectly three times in a row, then add 4–8 BPM at a time.</li>
+</ul>
+
+<h2>Choosing a click sound</h2>
+<p>Four sounds are included. A wood block is gentle for long sessions; a sharp beep cuts through loud instruments such as drums and brass; a clave sounds natural with acoustic music; and a hi-hat feels like playing along with a drummer. If you can't hear the click clearly while you play, switch sounds before turning up the volume.</p>
+
+<h2>Practicing with others</h2>
+<p>Choirs, bands and ensembles can share one metronome through a speaker to agree on a tempo before rehearsing without it. On video calls, network delay makes playing together in real time difficult; instead, agree on a BPM and let each person run the metronome locally.</p></div><!--/more--><h2>Questions</h2>
+  <details><summary>Is the timing accurate?</summary><p>Yes. Clicks are scheduled with the Web Audio clock, so they stay steady even when the page is busy.</p></details><details><summary>Can I use it with headphones?</summary><p>Yes. Any audio output works.</p></details><details><summary>Does it work offline?</summary><p>Once the page has loaded, the metronome itself needs no internet.</p></details><!--morefaq--><details><summary>What BPM should I start at?</summary><p>Start at a tempo where you can play the passage without mistakes, even if that is half the final speed. Accuracy at a slow tempo transfers to faster tempos.</p></details><details><summary>How do I find the tempo of a song?</summary><p>Play the song and tap T along with the beat for a few bars. The metronome sets itself to the average of your taps.</p></details><details><summary>Can I use odd time signatures?</summary><p>Yes. Set the number of beats per bar, for example 5 or 7, and use accents to show how the beats are grouped, such as 3+2 or 2+2+3.</p></details><details><summary>What is the range?</summary><p>From 20 to 300 BPM, which covers everything from very slow exercises to the fastest practice drills.</p></details><details><summary>Does it keep running if I switch tabs?</summary><p>Yes, while the page stays open. Some phones pause audio when the screen locks, so keep the screen on during practice.</p></details><!--/morefaq-->
   <p class="ui-note">Timing can vary slightly on very old or busy devices.</p>
 </section>
 <footer class="ui-foot">
