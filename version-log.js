@@ -4,6 +4,17 @@ window.USEFUL_VERSION_LOG = {
   "app": "Pendulum Metronome",
   "entries": [
     {
+      "version": "1.2",
+      "date": "2026-12-31",
+      "notes": [
+        "Set list: tempo, beats and sound for every song",
+        "Ten ready-made grooves",
+        "How steady are you? A tapping test",
+        "Two rhythms at once",
+        "Practice diary"
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-04",
       "notes": [
